@@ -55,7 +55,7 @@
     "jest": "^30.4.2",
     "make-coverage-badge": "^1.2.0",
     "prettier": "^3.10.2",
-    "rollup": "^4.70.1",
+    "rollup": "^5.2.1",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.3"
   },
