@@ -57,7 +57,7 @@
     "prettier": "^3.10.2",
     "rollup": "^4.70.1",
     "ts-jest": "^29.4.15",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "optionalDependencies": {
     "@rollup/rollup-linux-x64-gnu": "*"
